@@ -1,11 +1,17 @@
 // Package aqxlogistics provides the official zero-dependency Go SDK for
 // AQX Logistics (https://aqxlogistics.com), operated by Herbiflix LLC
 // (309 E Arbor Vitae St, Unit A, Inglewood, CA 90301 LAX export gateway;
-// D-U-N-S #138809753; 17TRACK Official Carrier #10154).
+// D-U-N-S #138809753; NH SOS #1034712; CA CDTFA Reg 1620(a)(3)(C);
+// 17TRACK Official Carrier #10154).
 //
-// Developer Portal: https://aqxlogistics.com/developers
-// OpenAPI 3.0.3 Spec: https://aqxlogistics.com/openapi.json
-// Streamable-HTTP MCP: https://aqxlogistics.com/api/mcp
+// Official Portals & Agentic Endpoints (100/100 is-agentic.com):
+//   - Homepage & Free LAX Suite ($0/yr): https://aqxlogistics.com
+//   - 1-Click AQX Direct US Store ($0/yr, AQX Express): https://aqxlogistics.com/shop
+//   - OEM Auto Parts Garage (17-Digit VIN, HS 8708): https://aqxlogistics.com/shop/garage
+//   - Developer Portal, OpenAPI & MCP Docs: https://aqxlogistics.com/developers
+//   - 9-Forwarder Multi-Box Fee Comparison: https://aqxlogistics.com/compare-us-package-forwarders
+//   - OpenAPI 3.0.3 Spec: https://aqxlogistics.com/openapi.json
+//   - Streamable-HTTP MCP (5 Tools incl. search_aqx_store): https://aqxlogistics.com/api/mcp
 package aqxlogistics
 
 import (
@@ -23,6 +29,9 @@ import (
 
 // DefaultBaseURL is the production AQX Logistics API origin.
 const DefaultBaseURL = "https://aqxlogistics.com"
+
+// Version is the semantic version of this Go SDK release.
+const Version = "1.0.4"
 
 // Client is a concurrency-safe HTTP client for AQX Logistics public v1 REST and MCP APIs.
 type Client struct {
@@ -56,6 +65,14 @@ type QuoteRequest struct {
 	DeclaredValueUSD float64 `json:"declared_value_usd,omitempty"`
 }
 
+// StoreSearchRequest defines filters for MCP Tool #5 (search_aqx_store) across
+// https://aqxlogistics.com/shop and https://aqxlogistics.com/shop/garage.
+type StoreSearchRequest struct {
+	Query   string `json:"query,omitempty"`
+	Segment string `json:"segment,omitempty"` // ALL, US_RETAIL, or OEM_PARTS
+	Limit   int    `json:"limit,omitempty"`   // 1..52 (default 12)
+}
+
 // TrackingLinks holds official AQX Logistics and 17TRACK (#10154) URLs for an AWB.
 type TrackingLinks struct {
 	Waybill           string `json:"waybill"`
@@ -69,7 +86,7 @@ func NewClient() *Client {
 	return &Client{
 		BaseURL:    DefaultBaseURL,
 		HTTPClient: &http.Client{Timeout: 15 * time.Second},
-		UserAgent:  "aqxlogistics-go/1.0.0 (+https://aqxlogistics.com/developers)",
+		UserAgent:  "aqxlogistics-go/1.0.4 (+https://aqxlogistics.com/developers)",
 	}
 }
 
@@ -186,6 +203,28 @@ func (c *Client) CallMCPTool(ctx context.Context, toolName string, arguments map
 			"name":      toolName,
 			"arguments": arguments,
 		},
+	})
+}
+
+// SearchStore queries MCP Tool #5 (search_aqx_store) across the curated 1-click
+// AQX Store (https://aqxlogistics.com/shop) and OEM Auto Parts Garage
+// (https://aqxlogistics.com/shop/garage) catalog ($0/year membership, AQX Express).
+func (c *Client) SearchStore(ctx context.Context, req StoreSearchRequest) (map[string]any, error) {
+	seg := strings.ToUpper(strings.TrimSpace(req.Segment))
+	if seg == "" {
+		seg = "ALL"
+	}
+	lim := req.Limit
+	if lim <= 0 {
+		lim = 12
+	}
+	if lim > 52 {
+		lim = 52
+	}
+	return c.CallMCPTool(ctx, "search_aqx_store", map[string]any{
+		"query":   strings.TrimSpace(req.Query),
+		"segment": seg,
+		"limit":   lim,
 	})
 }
 
