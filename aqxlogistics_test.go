@@ -23,4 +23,7 @@ func TestNewClientDefaults(t *testing.T) {
 	if c.BaseURL != DefaultBaseURL {
 		t.Fatalf("expected %s, got %s", DefaultBaseURL, c.BaseURL)
 	}
+	if !strings.Contains(c.UserAgent, Version) {
+		t.Fatalf("expected UserAgent to contain %s, got %s", Version, c.UserAgent)
+	}
 }
