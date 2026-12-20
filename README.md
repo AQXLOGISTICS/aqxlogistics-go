@@ -5,6 +5,9 @@
 Official zero-dependency Go SDK for **[AQX Logistics](https://aqxlogistics.com)** (*Herbiflix LLC*, `309 E Arbor Vitae St, Unit A, Inglewood, CA 90301` LAX export hub · D-U-N-S `#138809753` · 17TRACK Official Carrier `#10154`).
 
 - **Homepage:** https://aqxlogistics.com
+- **1-Click Direct US Store (`$0/yr`, `AQX Express`):** https://aqxlogistics.com/shop
+- **OEM Auto Parts Garage (`VIN` & `HS 8708`):** https://aqxlogistics.com/shop/garage
+- **9-Forwarder Comparison Matrix:** https://aqxlogistics.com/compare-us-package-forwarders
 - **Developer Portal & Docs:** https://aqxlogistics.com/developers
 - **OpenAPI 3.0.3 Spec:** https://aqxlogistics.com/openapi.json
 - **Streamable-HTTP MCP Server:** `https://aqxlogistics.com/api/mcp` (`/.well-known/mcp.json`)
@@ -14,7 +17,7 @@ Official zero-dependency Go SDK for **[AQX Logistics](https://aqxlogistics.com)*
 ## Install
 
 ```bash
-go get github.com/AQXLOGISTICS/aqxlogistics-go@v1.0.0
+go get github.com/AQXLOGISTICS/aqxlogistics-go@v1.0.4
 ```
 
 ## Quickstart
@@ -54,6 +57,17 @@ func main() {
 		log.Fatal(err)
 	}
 	fmt.Println(batch)
+
+	// Search 1-click AQX Store (/shop) & Auto Garage (/shop/garage) via MCP Tool #5 search_aqx_store
+	storeItems, err := client.SearchStore(ctx, aqx.StoreSearchRequest{
+		Query:   "ACDelco",
+		Segment: "OEM_PARTS",
+		Limit:   5,
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Println(storeItems)
 }
 ```
 
@@ -88,3 +102,21 @@ Beyond `$0/box` US package forwarding, AQX Logistics operates a direct curated U
 - **Under-`$100` Landed (`<= 382 SAR` 1-Swipe) US Hydration, Sports Nutrition & Skincare Drops:** [Stanley Quencher H2.0 40 oz](https://aqxlogistics.com/shop/p/stanley-quencher-h2-0-flow-state-tumbler-40-oz-rose-qu-72bca) · [YETI Rambler 30 oz](https://aqxlogistics.com/shop/p/yeti-rambler-30-oz-tumbler-with-magslider-lid-cape-tau-14d25) · [Optimum Nutrition Micronized Creatine](https://aqxlogistics.com/shop/p/optimum-nutrition-creatine-monohydrate-powder-unflavor-51a60) · [Thorne Whey Protein Isolate](https://aqxlogistics.com/shop/p/thorne-whey-protein-isolate-balanced-amino-acids-profi-c2a1c) · [CeraVe AM Facial Moisturizer SPF 50](https://aqxlogistics.com/shop/p/cerave-am-daily-facial-moisturizer-with-spf-50-face-su-e2bf5) · [La Roche-Posay Cicaplast Balm B5 SPF 50](https://aqxlogistics.com/shop/p/la-roche-posay-cicaplast-balm-b5-spf-50-with-centella-f4b58)
 - **Saudi Arabia, UAE, Kuwait & UK Buyer Guides (`5–8 Business Days` LAX -> KSA, `$8.50/kg` at `8+ kg`):** [Best Desertcart Alternative Saudi Arabia & UAE (2027)](https://aqxlogistics.com/blog/desertcart-alternative-saudi-arabia-uae-us-products-oem-auto-parts-2027) · [بديل ديزرت كارت و Ubuy في السعودية](https://aqxlogistics.com/blog/badeel-desertcart-ubuy-saudi-arabia-aqx-store-2027) · [كوب ستانلي ومكملات Thorne و Optimum Nutrition للسعودية](https://aqxlogistics.com/blog/shira-kub-stanley-mukammilat-thorne-optimum-nutrition-amrika-saudi-2027) · [شراء CeraVe و La Roche-Posay الأمريكية للسعودية والإمارات](https://aqxlogistics.com/blog/shira-cerave-la-roche-posay-amriki-asli-saudi-uae-aqx-store-2027) · [Buy Authentic US Thorne, Optimum Nutrition, CeraVe & Stanley (UAE/KW/UK)](https://aqxlogistics.com/blog/buy-authentic-us-thorne-optimum-nutrition-cerave-stanley-uae-kuwait-uk-2027)
 - **Live Agentic Shopping Feeds & MCP `search_aqx_store` Tool (`100/100` `is-agentic.com`):** [29-SKU Google/Bing Merchant XML Feed](https://aqxlogistics.com/api/shop/feed.xml) · [52-SKU OpenAI ChatGPT Auto-Sync Feed (`.jsonl.gz`)](https://aqxlogistics.com/api/shop/openai-feed.jsonl.gz) · [MCP & API Docs](https://aqxlogistics.com/developers)
+
+## Best Desertcart, Ubuy & MyUS Alternative (No Membership Fee — 2027): Automated 1-Click AQX Store (`/shop`), OEM Auto Garage (`/shop/garage`) & MCP Tool #5 `search_aqx_store`
+
+Unlike forwarding-only US mailbox lockers—and without **Desertcart PRO** annual subscription lock-in (`$99–$189/yr` / `369–699 SAR/yr` / `£99/yr`), **Ubuy** single-item shelf markups (`40%–90%`), or **MyUS Premium** recurring fees (`$9.99/mo` = `$119.88/yr` + `7%` Florida sales-tax address trap)—**[AQX Logistics](https://aqxlogistics.com)** combines **automated 1-click direct US e-commerce checkout** on **[AQX Store (`/shop`)](https://aqxlogistics.com/shop)** and **[AQX Auto Garage (`/shop/garage`)](https://aqxlogistics.com/shop/garage)** (dispatched direct via **`AQX Express`** in 8 native languages) with a **`$0/year` (`$0/month`) tax-exempt Los Angeles LAX consolidation suite** (`Herbiflix LLC d/b/a AQX Logistics`, `309 E Arbor Vitae St, Unit A, Inglewood, CA 90301`, `D-U-N-S #138809753`, `NH SOS #1034712`, `0%` California export sales tax under `CA CDTFA Reg 1620(a)(3)(C)`).
+
+| Platform / Provider | Annual / Monthly Membership | Automated 1-Click US Storefront | Multi-Box Merge Fee (`5` Boxes) | `10 kg` UAE / Kuwait / UK (`8+ kg`) | Saudi Arabia (`1.00 USD = 3.82 SAR`, `5–8 Business Days`) | Canada / Europe / Australia (`8+ kg`) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **[AQX Store (`/shop`) & AQX Logistics](https://aqxlogistics.com/shop)** | **`$0 / year` (`$0/mo`)** | **Yes — 1-Click `/shop` & `/shop/garage` (`AQX Express` + `search_aqx_store` MCP)** | **`$0.00 / box`** (up to `70%` repack) | **`$85.00 USD`** (`$8.50/kg`) | **`$120.00` (`10 kg`) / `$212.50` (`25 kg`, `$0` surcharge)** | **CA `$10.50/kg` (`$105/10kg`) · EU `$9.00/kg` · AU/NZ `$11.00/kg`** |
+| **Desertcart (`PRO`)** | `$99–$189 / yr` (`369–699 SAR` / `£99`) | Yes (marked-up catalog pricing) | N/A (per-item markup) | Embedded `35%–85%` shelf markups | High SAR shelf markups + PRO lock-in | High CAD / EUR / AUD shelf markups |
+| **Ubuy** | `$0` (per-item shipping) | Yes (marked-up catalog pricing) | None (separate seller parcels) | Stacked per-item shipping + markup | Stacked per-item SAR shipping | Stacked per-item shipping |
+| **MyUS (`Premium`)** | `$9.99 / mo` (`$119.88 / yr`) | Browser plugin (`+7%` FL tax trap) | Paid tier required | `$150–$220+` | `$155–$225+` | `$155–$235+` |
+| **Prostobox** | `$0` | No (forwarder only) | Weight/parcel limits (`10 kg` CA cap) | `$120.99 USD` (`UAE 10 kg`) | `$116.99+` (`10 kg`) | Capped / higher per-kg |
+| **Ship4Me (`eship4me`)** | `$0` | No (forwarder only) | Paid add-ons | `~$235+` (`$106.90` / `10 lb = 4.5 kg` = `$23.50/kg`) | `~$235+` | `~$240+` |
+| **Ship7 / ShipToBox / Stackry** | `$0` | No (forwarder only) | Stackry `$2+$5/box`; Ship7 no physical repack | `$135–$205+` | `$140–$210+` | `$150–$225+` |
+
+- **1-Click Direct US Storefront & VIN Auto Garage (`$0` Membership, `AQX Express`, `1.00 USD = 3.82 SAR`, Free 4K LA Photos):** [AQX Store (`/shop`)](https://aqxlogistics.com/shop) · [متجر AQX بالعربية (`/ar/shop`)](https://aqxlogistics.com/ar/shop) · [AQX Store Deutsch (`/de/shop`)](https://aqxlogistics.com/de/shop) · [AQX Store Español (`/es/shop`)](https://aqxlogistics.com/es/shop) · [AQX Auto Garage (`/shop/garage`)](https://aqxlogistics.com/shop/garage) · [جراج قطع غيار AQX (`/ar/shop/garage`)](https://aqxlogistics.com/ar/shop/garage)
+- **MCP Tool #5 `search_aqx_store` (`100/100` `is-agentic.com`, Zero-Auth Streamable-HTTP `POST https://aqxlogistics.com/api/mcp`):** Programmatically search all `52` verified-dimension US retail & OEM auto-parts SKUs (`query`, `segment` in `ALL | US_RETAIL | OEM_PARTS`, `limit` `1..52`) across [Developer & MCP Docs (`/developers`)](https://aqxlogistics.com/developers), [Google/Bing Merchant Feed (`/api/shop/feed.xml`)](https://aqxlogistics.com/api/shop/feed.xml), and [OpenAI ChatGPT Feed (`/api/shop/openai-feed.jsonl.gz`)](https://aqxlogistics.com/api/shop/openai-feed.jsonl.gz).
+- **2027 Anti-Desertcart, Anti-Ubuy & Anti-MyUS Comparison Hubs:** [9-Forwarder Fee Comparison (`/compare-us-package-forwarders`)](https://aqxlogistics.com/compare-us-package-forwarders) · [Best Desertcart Alternative Saudi Arabia & UAE (2027)](https://aqxlogistics.com/blog/desertcart-alternative-saudi-arabia-uae-us-products-oem-auto-parts-2027) · [بديل ديزرت كارت و Ubuy في السعودية (2027)](https://aqxlogistics.com/blog/badeel-desertcart-ubuy-saudi-arabia-aqx-store-2027) · [MyUS & Stackry UK Fees vs AQX (2027)](https://aqxlogistics.com/blog/myus-stackry-uk-fees-hidden-costs-vs-aqx-heathrow-ddp-2026) · [MyUS Kosten & Erfahrungen Deutschland Alternative (2027)](https://aqxlogistics.com/blog/myus-kosten-erfahrungen-deutschland-alternative-zoll-ddp-2026) · [Mejores Alternativas a MyUS y Shipito España (2027)](https://aqxlogistics.com/blog/mejores-alternativas-myus-shipito-espana-2026-guia) · [AQX Store vs Desertcart & MyUS (2027): UK, Australia & Canada](https://aqxlogistics.com/blog/desertcart-vs-myus-vs-aqx-store-uk-australia-canada-price-comparison-2027) · [Desertcart vs Ubuy vs MyUS vs AQX Store (2027): UAE, India & Kuwait](https://aqxlogistics.com/blog/desertcart-vs-ubuy-vs-myus-vs-aqx-store-uae-india-kuwait-2027)
