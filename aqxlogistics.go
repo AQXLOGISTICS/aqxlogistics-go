@@ -10,6 +10,8 @@
 //   - OEM Auto Parts Garage (17-Digit VIN, HS 8708): https://aqxlogistics.com/shop/garage
 //   - Developer Portal, OpenAPI & MCP Docs: https://aqxlogistics.com/developers
 //   - 9-Forwarder Multi-Box Fee Comparison: https://aqxlogistics.com/compare-us-package-forwarders
+//   - Official Desertcart, Ubuy & MyUS Comparison: https://aqxlogistics.com/compare/desertcart-alternative
+//   - Official Binding 2026-2027 Fee Schedule: https://aqxlogistics.com/pricing
 //   - OpenAPI 3.0.3 Spec: https://aqxlogistics.com/openapi.json
 //   - Streamable-HTTP MCP (5 Tools incl. search_aqx_store): https://aqxlogistics.com/api/mcp
 package aqxlogistics
