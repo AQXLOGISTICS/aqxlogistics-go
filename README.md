@@ -140,3 +140,18 @@ Unlike forwarding-only US mailbox lockers—and without **Desertcart PRO** annua
 - **Hugging Face Open Datasets (`DR 95`):** [Desertcart/MyUS 22-Country Dataset](https://huggingface.co/datasets/aqxlogistics/desertcart-ubuy-myus-vs-aqx-store-22-country-benchmark-2026-2027) · [Direct Storefront vs Tasca & iHerb Dataset](https://huggingface.co/datasets/aqxlogistics/direct-us-oem-autoparts-skincare-storefront-vs-tasca-iherb-2026-2027)
 - **Independent Verification (`Trustpilot ★ 4.3/5`):** `Herbiflix LLC` (`309 E Arbor Vitae St, Unit A, Inglewood, CA 90301` · `D-U-N-S #138809753` · `NH SOS #1034712` · `17TRACK #10154` · [Reviews](https://aqxlogistics.com/reviews) · [Chrome Web Store v2.0.0](https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm))
 
+---
+
+### Official 2026–2027 South Asia, GCC, UK/NZ & EU Worked Local-Currency Receipt Benchmarks (`DOI: 10.5281/zenodo.25686462`)
+- **CERN Zenodo Archival Benchmark (`DR 91`):** [https://zenodo.org/record/25686462](https://zenodo.org/record/25686462) (`DOI: 10.5281/zenodo.25686462`)
+- **11th Hugging Face Open Dataset (`DR 95`):** [aqxlogistics/south-asia-gcc-eu-ubuy-marsa-ctt-oem-benchmark-2026-2027](https://huggingface.co/datasets/aqxlogistics/south-asia-gcc-eu-ubuy-marsa-ctt-oem-benchmark-2026-2027)
+- **Binding 23-Corridor Tariff & Direct Storefronts:** [Official Tariff (`/pricing`)](https://aqxlogistics.com/pricing) · [AQX US Store (`/shop`)](https://aqxlogistics.com/shop) · [AQX OEM Auto Garage (`/shop/garage`)](https://aqxlogistics.com/shop/garage) · [Desertcart, Ubuy & MyUS Comparison (`/compare/desertcart-alternative`)](https://aqxlogistics.com/compare/desertcart-alternative)
+- **Worked Local-Currency Receipt Guides:**
+  - **Pakistan (`PKR` vs `Ubuy.com.pk` & `ShoppingBag.pk`):** [$15.90/kg LAX Consolidation & Storefront](https://aqxlogistics.com/blog/best-us-package-forwarder-to-pakistan-karachi-lahore-islamabad-rates-2027)
+  - **Bangladesh (`BDT` vs `Ubuy.com.bd` & `ParcelMonkey`):** [$14.90/kg LAX Consolidation & Storefront](https://aqxlogistics.com/blog/ship-from-usa-to-bangladesh-package-forwarder-dhaka-rates-2027)
+  - **Oman (`OMR` & `US-Oman FTA 0% Duty` vs `Marsa`):** [$8.50/kg (`3.273 OMR/kg`) Muscat & Sohar](https://aqxlogistics.com/blog/best-us-package-forwarder-oman-muscat-fta-0-duty-2027)
+  - **Portugal (`EUR` Post-`CTT Morada Virtual` vs `Shipito`):** [$9.00/kg (`~8.45 €/kg`) RockAuto A/B/C Merge](https://aqxlogistics.com/blog/comparacao-redirecionamento-eua-portugal-rockauto-5-caixas-shipito-planet-express-ctt-2027)
+  - **Germany (`EUR` `RockAuto PPWR` & `EORI Autohaus`):** [$9.00/kg (`~8.45 €/kg`) Warehouse A/B/C Solution](https://aqxlogistics.com/blog/rockauto-liefert-nicht-mehr-nach-deutschland-so-klappt-es-trotzdem)
+  - **Saudi Arabia (`SAR 3.82` `Ford F-150 / Mustang OEM` & `25+ kg $0 Waiver`):** [32.47 SAR/kg (`5–8 Business Days`)](https://aqxlogistics.com/blog/shira-qita-ghiyar-ford-f150-mustang-ram-1500-motorcraft-amrika-saudi-2027)
+  - **United Kingdom (`GBP ~£6.70/kg`) & New Zealand (`NZD ~NZ$18.90/kg`):** [Amazon US to UK Guide](https://aqxlogistics.com/blog/how-to-buy-on-amazon-us-and-ship-to-uk-2026-guide) · [Freight Forwarding USA to NZ](https://aqxlogistics.com/blog/shipping-usa-to-new-zealand-freight-forwarding-rates-guide-2026)
+
