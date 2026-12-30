@@ -79,7 +79,7 @@ func main() {
 
 ## Verified 2027 Commercial Express Tiers (`8.0+ kg`, `$0` Multi-Box Consolidation)
 
-| Region / Corridor | `8.0+ kg` Express Rate | Standard `< 8.0 kg` (`$31.00` min) |
+| Region / Corridor | `8.0+ kg` Express Rate | Standard `< 8.0 kg` (`$31–$55` corridor starter min) |
 | :--- | :--- | :--- |
 | **GCC, United Kingdom & Hong Kong** (`SA, AE, KW, QA, BH, OM, GB, HK`) | **`$8.50 / kg`** | `$15.50 / kg` |
 | **European Union** (`DE, FR, ES, NL, SE, PT`) | **`$9.00 / kg`** | `$15.50 / kg` |
